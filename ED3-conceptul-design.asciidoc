@@ -1,0 +1,3 @@
+Assign weightage for the started objectives
+|OBJECTIVES|WEIGHTAGE SCORE|
+|----------|---------------|F|
