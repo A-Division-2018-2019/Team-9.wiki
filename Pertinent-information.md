@@ -45,3 +45,7 @@ The idea is presented as an aid for people to speed up the folding process and p
 
 
 ![](https://user-images.githubusercontent.com/42838090/49434899-4e65e800-f7db-11e8-8d39-ce2677aa17e4.PNG)
+
+![](https://user-images.githubusercontent.com/42838090/49435172-f8de0b00-f7db-11e8-8548-6aacf89b159f.PNG)
+
+
