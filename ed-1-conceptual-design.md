@@ -30,7 +30,7 @@
 |+ score	|22	|0|	25|
 |-score	|21|	0	|17|
 |Total|	01	|0	|08|
-                                        ##    JUSTIFICATION
+                                   
 
 ## CONCEPTUAL DESIGN
 
