@@ -13,23 +13,25 @@
 |Maintanance|	7|
 
 
-Designs
+## Designs
 
 |Design 1|Folding by using linkage mechanism|
 |--------|----------------------------------|
 |Design 2|Folding by using flap boards|
 |Design 3| Automatic folding machine|
 
-PUGH Chart
-Objectives	Design 1	Design 2	Design 3
-Safety	+	Datum	+
-Cost	-	Datum	--
-Use of standard parts	--	Datum	++
-Ease of use	+	Datum	-
-maintenance	+	Datum	0
-+ score	22	0	25
--score	21	0	17
-Total	01	0	08
+## PUGH Chart
+
+|Objectives|Design 1|Design 2|Design 3|
+|----------|--------|--------|--------|
+|Safety|	+|	Datum	|+|
+|Cost	|-	|Datum	|--|
+|Use of standard parts|	--|	Datum	|++|
+|Ease of use	|+	|Datum	|-|
+|maintenance	|+|	Datum|	0|
+|+ score	|22	|0|	25|
+|-score	|21|	0	|17|
+|Total|	01	|0	|08|
                                             JUSTIFICATION
 CONCEPTUAL DESIGN
 Design idea name	Objectives	Score given	Justification
