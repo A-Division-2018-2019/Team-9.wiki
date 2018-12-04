@@ -1,14 +1,33 @@
                                      
-                                             Cloth folding machine
-Introduction-:
+                             ### Cloth folding machine.
+
+## Introduction-:
 
 People now a days have been living with tight schedule in their daily life. House hold chorus has been a burden of many among the entire chorus that are time and energy consuming is the part where laundries are time concern. This work is a burden for many and sometimes tiring depends on the amount of clothing. Cloths such as shirts, pants etc./- are the usual if the family is large it will consume a lot of time and energy. 
 
-About the project -:
+## About the project -:
 
      Cloth folding machine is an automatic motor-controlled cloth folding. The aim of this project is to fold the cloth merely by pressing a button. It will the fold the cloth by itself this system uses 4 DC gear motors to control the motion of the folding path.
  
 We have gathered information on our project through internet, we have gone through a lot of patient information, we had been to koppikar road, shah bazar, duragad bali, gokul road etc in hubli to interview the client and understand the difficulty in folding the cloth especially during the peak season of festival.
+
+
+
+# We have viewed a lot of videos on YouTube some of them-:
+[1]https://youtu.be/2Uay9hzwusk.
+
+2)	https://youtu.be/OTIuf46fZ0g.
+3)	https://youtu.be/QXwkz8MBALc.
+4)	https://youtu.be/gGlLr4Ftdfc.
+5)	https://youtu.be/uPcGSQD1yWs.
+6)	https://youtu.be/nseoud1M3eg.
+7)	https://youtu.be/TpwwuhUj_dU.
+
+We referred few patents -:
+1)	https://openscholarship.wustl.edu/cgi/viewcontent.cgi?article=1089&context=mems411.
+2)	https://www.ijcaonline.org/archives/volume162/number10/mahajan-2017-ijca-913344.pdf.
+3)	http://www.ijtre.com/images/scripts/20150207115.pdf.
+
 
 Concept.
 
