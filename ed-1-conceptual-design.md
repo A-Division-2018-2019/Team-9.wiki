@@ -53,15 +53,6 @@
 
 ## Function tree
 
-
-
-
-
-
-
-
-
-
 ## Subfunction interaction 
 
 |S1	|s2|	s3     |            s4|
