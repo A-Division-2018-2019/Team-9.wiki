@@ -1,5 +1,4 @@
-                                     
-                             ### Cloth folding machine.
+### Cloth folding machine.
 
 ## Introduction-:
 
