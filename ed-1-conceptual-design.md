@@ -14,6 +14,7 @@
 
 
 Designs
+
 |Design 1|Folding by using linkage mechanism|
 |--------|----------------------------------|
 |Design 2|Folding by using flap boards|
