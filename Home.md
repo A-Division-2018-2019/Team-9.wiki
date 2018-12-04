@@ -1,1 +1,2 @@
-Welcome to the Team-9 wiki!
+![](https://user-images.githubusercontent.com/42838090/49424417-87449380-f7c0-11e8-926d-c2238856955c.PNG)
+![](https://user-images.githubusercontent.com/42838090/49424576-076af900-f7c1-11e8-9ad0-d061799cf428.PNG)
