@@ -4,11 +4,7 @@
 
 People now a days have been living with tight schedule in their daily life. House hold chorus has been a burden of many among the entire chorus that are time and energy consuming is the part where laundries are time concern. This work is a burden for many and sometimes tiring depends on the amount of clothing. Cloths such as shirts, pants etc./- are the usual if the family is large it will consume a lot of time and energy. 
 
-## About the project -:
-
-     Cloth folding machine is an automatic motor-controlled cloth folding. The aim of this project is to fold the cloth merely by pressing a button. It will the fold the cloth by itself this system uses 4 DC gear motors to control the motion of the folding path.
- 
-We have gathered information on our project through internet, we have gone through a lot of patient information, we had been to koppikar road, shah bazar, duragad bali, gokul road etc in hubli to interview the client and understand the difficulty in folding the cloth especially during the peak season of festival.
+## About the project -:Cloth folding machine is an automatic motor-controlled cloth folding. The aim of this project is to fold the cloth merely by pressing a button. It will the fold the cloth by itself this system uses 4 DC gear motors to control the motion of the folding path.We have gathered information on our project through internet, we have gone through a lot of patient information, we had been to koppikar road, shah bazar, duragad bali, gokul road etc in hubli to interview the client and understand the difficulty in folding the cloth especially during the peak season of festival.
 
 
 
