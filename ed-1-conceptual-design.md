@@ -4,13 +4,18 @@
 ## Assign weightage for the started objectives
 
 |--------|---------|
+|OBJECTIVES|	WEIGHTAGE SCORE|
 
- |OBJECTIVES|	WEIGHTAGE SCORE|
 |safety|	9|
+
 |cost	|5|
+
 |Use of standard parts	|8|
+
 |Ease of use	|8|
+
 |Maintanance|	7|
+
 
 Designs
 Design 1
