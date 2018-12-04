@@ -3,7 +3,8 @@
 
 ## Assign weightage for the started objectives
 
-|--------|---------|
+|----------|-------------------|
+
 |OBJECTIVES|	WEIGHTAGE SCORE|
 
 |safety|	9|
