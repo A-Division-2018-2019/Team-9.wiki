@@ -71,39 +71,48 @@
 |spatial         |                          yes  |                  no  |                no|
 
 ## justification
+
 material(s2 &s3&s4)=the cloth is interconnected because there is continuous flow.
 Energy (s3&s2&s4)=power is essential for all the part of machine
 Spatial (s1&s2)=part is connected ,there is continuous flow.
-Spatial (s1&s3)=part is not connected ,there is no continuous flow.
-Spatial (s1&s4)=there is not  continuous  flow.               
-S2
-	S1
-	S3
-	S4
 
-material	yes	Yes	yes
-energy	yes	yes	yes
-spatial	yes	no	no
-Justification
+Spatial (s1&s3)=part is not connected ,there is no continuous flow.
+
+Spatial (s1&s4)=there is not  continuous  flow.  
+             
+|S2|S1|S3|S4|
+|--|--|--|--|
+|material|	yes|	Yes	|yes|
+|energy|	yes|	yes|	yes|
+|spatial	|yes	|no|	no|
+
+
+## Justification
 Material (s1&s3&s4)= the material is used in the s2 that is placing the cloth is continuous flow is there between them
 Energy (s1&s3&s4)=electricity is compulsory for all the procedure
 Spatial (s1&s3&s4)=the parts are connected together in s1 and s2 but not continuously through out the machine 
-S3	S1	S2	S4
- material	yes	yes	yes
-energy	yes	yes	yes
-spatial	no	yes	No
 
-JUSTIFICATION
+|S3|S1|	S2|	S4|
+|--|--|---|-------|
+ |material|	yes|	yes|	yes|
+|energy|	yes|	yes	|yes|
+|spatial|	no|	yes	|No|
+
+## JUSTIFICATION
+
 Material (s1&s2&s4)=the material that is cloth will be in continuos flow so there is a interaction between them
 Energy (s1&s2&s4)= electricity must be compulsory
 Spatial(s1&s4)= the parts are not connected with s3
 Spatial(s3&s2)=there is connection between them
-S4	S1	S2	S3
-Material	no	yes	yes
-Energy	yes	yes	yes
-spatial	no	no	yes
 
-JUSTIFICATION
+|S4|S1|S2|S3|
+|--|--|--|--|
+|Material|	no|	yes|	yes|
+|Energy|	yes|	yes	|yes|
+|spatial|	no|	no	|yes|
+
+
+## JUSTIFICATION
 Material(s2&s3)=material is common in both subsystem with s4
 (s1 with s4)= material is not in continuous flow.
 Energy (s1&s2&s3) =energy is compulsory.
