@@ -44,16 +44,14 @@
 |Design 3	|Safety	|+7	|Safety is  better  as compared to datum because here machine is fully automatic|
 ||	Ease of use	|+8|	It is not so easy as compared to datum|
 	||Cost	|--5	|The cost is high because the components cost is high|
-	||Maintenance|	-8|	Maintenance is difficult because of using high standard |
-Parts
-Design 2	Safety	0	Datum
-	Ease of use	0	Datum
-	Cost	0	Datum
-	Maintenance	0	Datum
-	Use of standard parts	0	Datum
+	||Maintenance|	-8|	Maintenance is difficult because of using high standard parts |
+|Design 2	|Safety	|0	|Datum|
+||	Ease of use|	0	|Datum|
+	||Cost|	0|	Datum|
+	||Maintenance|	0|	Datum|
+	||Use of standard parts|	0	|Datum|
 
-Function tree
-
+## Function tree
 
 
 
@@ -64,15 +62,15 @@ Function tree
 
 
 
-	S1	s2	s3                 s4
+## Subfunction interaction 
 
-  material	yes                       yes             yes                       
+|S1	|s2|	s3     |            s4|
+|-------|--|-----------|--------------|
+|  material	|yes    |                   yes|             yes               |        
+|energy       |                          yes	  |         yes	|yes|	
+|spatial         |                          yes  |                  no  |                no|
 
-energy                                 yes	           yes	yes
-	
-spatial                                   yes                    no                  no
-Subfunction interaction
-justification
+## justification
 material(s2 &s3&s4)=the cloth is interconnected because there is continuous flow.
 Energy (s3&s2&s4)=power is essential for all the part of machine
 Spatial (s1&s2)=part is connected ,there is continuous flow.
