@@ -43,13 +43,13 @@
 |	|Use of standard parts	|--8	|Standard parts are not used compared to datum|
 |Design 3	|Safety	|+7	|Safety is  better  as compared to datum because here machine is fully automatic|
 ||	Ease of use	|+8|	It is not so easy as compared to datum|
-	||Cost	|--5	|The cost is high because the components cost is high|
-	||Maintenance|	-8|	Maintenance is difficult because of using high standard parts |
+||Cost	|--5	|The cost is high because the components cost is high|
+||Maintenance|	-8|	Maintenance is difficult because of using high standard parts |
 |Design 2	|Safety	|0	|Datum|
 ||	Ease of use|	0	|Datum|
-	||Cost|	0|	Datum|
-	||Maintenance|	0|	Datum|
-	||Use of standard parts|	0	|Datum|
+||Cost|	0|	Datum|
+||Maintenance|	0|	Datum|
+||Use of standard parts|	0	|Datum|
 
 ## Function tree
 
