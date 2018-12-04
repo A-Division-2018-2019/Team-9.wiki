@@ -1,5 +1,3 @@
-### ED3 Conceptual design
-
 
 ## Assign weightage for the started objective
 
@@ -32,18 +30,21 @@
 |+ score	|22	|0|	25|
 |-score	|21|	0	|17|
 |Total|	01	|0	|08|
-                                            JUSTIFICATION
-CONCEPTUAL DESIGN
-Design idea name	Objectives	Score given	Justification
-Design 1	Safety	+9	It is a table soft device and this is very much safer to handle
-	Ease of use	+8	It is  easy to use it includes only one process  But datum has the so many procedure to to carry out the function
-	Cost	-5	Cost is not much compared to datum but it is affordable
-	Maintenance	-7	Its maintenance is  difficult because of more than two separate parts compared to  datum’s maintenance 
-	Use of standard parts	--8	Standard parts are not used compared to datum
-Design 3	Safety	+7	Safety is  better  as compared to datum because here machine is fully automatic
-	Ease of use	+8	It is not so easy as compared to datum
-	Cost	--5	The cost is high because the components cost is high
-	Maintenance	-8	Maintenance is difficult because of using high standard 
+                                        ##    JUSTIFICATION
+
+## CONCEPTUAL DESIGN
+
+|Design idea name|	Objectives	|Score given	|Justification|
+|----------------|----------------------|---------------|-------------|
+|Design 1|	Safety|	+9|	It is a table soft device and this is very much safer to handle|
+|	|Ease of use	|+8|	It is  easy to use it includes only one process  But datum has the so many procedure to to carry out the function|
+|	|Cost|	-5|	Cost is not much compared to datum but it is affordable|
+|| Maintenance|-7|	Its maintenance is  difficult because of more than two separate parts compared to  datum’s maintenance |
+|	|Use of standard parts	|--8	|Standard parts are not used compared to datum|
+|Design 3	|Safety	|+7	|Safety is  better  as compared to datum because here machine is fully automatic|
+||	Ease of use	|+8|	It is not so easy as compared to datum|
+	||Cost	|--5	|The cost is high because the components cost is high|
+	||Maintenance|	-8|	Maintenance is difficult because of using high standard |
 Parts
 Design 2	Safety	0	Datum
 	Ease of use	0	Datum
