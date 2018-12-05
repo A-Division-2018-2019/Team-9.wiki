@@ -5,3 +5,6 @@
 ![](https://user-images.githubusercontent.com/42838090/49438523-9b9a8780-f7e4-11e8-9999-8cc1d8d205c9.PNG)
 sprint 1 testing
 ![](https://user-images.githubusercontent.com/42838090/49440417-9d1a7e80-f7e9-11e8-9daa-a57bc2ce8fd1.PNG)
+        
+    sprint 01 video
+https://photos.app.goo.gl/qpzeKH4HDM6TCnqGA
