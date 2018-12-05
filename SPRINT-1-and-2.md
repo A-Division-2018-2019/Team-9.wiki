@@ -8,3 +8,9 @@ sprint 1 testing
         
     sprint 01 video
 https://photos.app.goo.gl/qpzeKH4HDM6TCnqGA
+   
+
+
+   sprint 02 video
+
+https://photos.app.goo.gl/wNNYiDEWHTqLAdQS7
